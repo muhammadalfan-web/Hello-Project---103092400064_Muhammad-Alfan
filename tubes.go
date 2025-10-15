@@ -1,5 +1,7 @@
 package main
 
+// menambahkan komentar untuk tugas wawasan global
+
 import "fmt"
 
 type Medali struct {
